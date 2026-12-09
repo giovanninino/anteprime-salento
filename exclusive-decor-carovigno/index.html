@@ -2,84 +2,250 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Exclusive Decor Design | Ristrutturazioni, resine e microcemento a Carovigno</title>
-<meta name="description" content="Anteprima dimostrativa del sito di Ristrutturazioni e Resine Exclusive Decor Design Pavimenti in resina, Microcemento, ristrutturazioni, resine e microcemento a Carovigno.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<title>Exclusive Decor Design · Resine e microcemento a Carovigno</title>
+<meta name="description" content="Anteprima dimostrativa del sito di Ristrutturazioni e Resine Exclusive Decor Design Pavimenti in resina, Microcemento, resine e microcemento a Carovigno.">
+<meta name="theme-color" content="#141413">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config={theme:{extend:{fontFamily:{head:['"Plus Jakarta Sans"','sans-serif'],body:['Inter','sans-serif']}}}}</script>
-<style>body{font-family:Inter,sans-serif;background:#FAF8F5;color:#1C1917}.font-head{font-family:"Plus Jakarta Sans",sans-serif}html{scroll-behavior:smooth}</style>
+<style>
+:root{--a:#A64B2A;--on:#FFFFFF}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:#F9F7F4;color:#141413}
+.font-display{font-family:"Playfair Display",Georgia,serif;font-weight:500;letter-spacing:-.01em}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+#nav.compact .navin{height:3.75rem}
+#nav.compact{box-shadow:0 8px 30px -12px rgba(20,20,19,.25)}
+.navin{transition:height .35s ease}
+.opt{transition:all .2s ease}
+.opt[aria-pressed="true"]{background:#141413;color:#fff;border-color:#141413}
+.lang-btn[aria-pressed="true"]{background:#141413;color:#fff}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition-duration:0s!important;animation:none!important}}
+</style>
 </head>
-<body class="antialiased">
-<header class="fixed top-0 inset-x-0 z-50 bg-[#FAF8F5]/90 backdrop-blur border-b border-stone-200">
- <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
-  <a href="#top" class="font-head font-extrabold text-lg sm:text-xl truncate" style="color:#0F4C5C">Exclusive Decor Design</a>
-  <a href="tel:+393398084892" class="shrink-0 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-white" style="background:#0F4C5C"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg> Chiama ora</a>
+<body class="antialiased pb-24 md:pb-0">
+<header id="nav" class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-white/80 border-b border-stone-200/70 transition-shadow">
+ <div class="navin max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between gap-4">
+  <a href="#top" class="font-display text-xl sm:text-2xl truncate">Exclusive Decor Design</a>
+  <nav class="hidden lg:flex items-center gap-8 text-sm text-stone-600">
+   <a href="#servizi" class="hover:text-stone-900" data-i18n="nav_services">Servizi</a><a href="#interventi" class="hover:text-stone-900" data-i18n="nav_work">Interventi</a>
+   <a href="#sopralluogo" class="hover:text-stone-900" data-i18n="nav_visit">Sopralluogo</a><a href="#contatti" class="hover:text-stone-900" data-i18n="nav_contact">Contatti</a></nav>
+  <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+   <div class="flex rounded-full border border-stone-300 p-0.5 text-xs font-semibold" role="group" aria-label="Lingua / Language">
+    <button type="button" class="lang-btn rounded-full px-2.5 py-1" data-lang="it" aria-pressed="true">IT</button>
+    <button type="button" class="lang-btn rounded-full px-2.5 py-1" data-lang="en" aria-pressed="false">EN</button></div>
+   <a href="tel:+393398084892" class="hidden sm:inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold hover:opacity-90 transition" style="background:#A64B2A;color:#FFFFFF"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-i18n="call_now">Chiama ora</span></a>
+  </div>
  </div>
 </header>
 <main id="top">
-<section class="pt-28 pb-16 sm:pt-36 sm:pb-24" style="background:linear-gradient(135deg,#0F4C5C1A 0%,#FAF8F5 55%)">
- <div class="max-w-6xl mx-auto px-4">
-  <span class="inline-block rounded-full bg-white border border-stone-200 px-4 py-1.5 text-sm font-semibold shadow-sm">★ 5.0 su Google • Carovigno</span>
-  <h1 class="font-head font-extrabold text-3xl sm:text-5xl leading-tight mt-5 max-w-3xl">Pavimenti in resina e microcemento che trasformano gli ambienti</h1>
-  <p class="mt-5 text-lg text-stone-600 max-w-2xl">Superfici continue, moderne e senza fughe per casa, negozi e locali a Carovigno e in tutto l&#x27;Alto Salento.</p>
-  <p class="mt-3 text-sm text-stone-500">5.0 su 5 · 9 recensioni su Google</p>
-  <div class="mt-8 flex flex-col sm:flex-row gap-3">
-   <a href="tel:+393398084892" class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-semibold text-white shadow-lg hover:opacity-90 transition" style="background:#0F4C5C"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg> Chiama subito</a>
-   <a href="https://wa.me/393398084892?text=Salve%2C%20vorrei%20richiedere%20un%20preventivo" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-semibold border-2 bg-white hover:bg-stone-50 transition" style="border-color:#0F4C5C;color:#0F4C5C">WhatsApp</a>
+<section class="relative min-h-[92vh] flex items-end bg-[#2A2723] overflow-hidden">
+ <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=2000&q=80&auto=format&fit=crop" alt="Immagine d'atmosfera di architettura mediterranea" data-i18n-alt="hero_alt" width="2000" height="1333" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover">
+ <div class="absolute inset-0 bg-gradient-to-t from-[#141413] via-[#141413]/55 to-[#141413]/20"></div>
+ <div class="relative w-full max-w-7xl mx-auto px-5 lg:px-8 pt-36 pb-16 sm:pb-24">
+  <div class="reveal"><div class="inline-flex items-center gap-3 rounded-full bg-white/10 backdrop-blur-md border border-white/25 pl-2 pr-5 py-2 text-white">
+      <span class="flex items-center justify-center w-9 h-9 rounded-full" style="background:#A64B2A;color:#FFFFFF"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span>
+      <span class="text-sm sm:text-base"><strong class="font-semibold text-lg">5.0 ★</strong> <span data-i18n="on_google">su Google</span> · 9 <span data-i18n="reviews_word">recensioni</span></span></div></div>
+  <p class="reveal mt-8 text-xs sm:text-sm uppercase tracking-[0.3em] text-white/70"><span data-i18n="kind">Resine e microcemento</span> · Carovigno (BR)</p>
+  <h1 class="reveal font-display text-white text-4xl sm:text-6xl lg:text-7xl leading-[1.05] mt-4 max-w-4xl" data-i18n="h1">Resine e microcemento: superfici continue che trasformano lo spazio</h1>
+  <p class="reveal mt-6 text-lg sm:text-xl text-white/75 max-w-2xl" data-i18n="sub">Pavimenti, pareti e bagni senza fughe per case, ville e locali in tutto l&#x27;Alto Salento.</p>
+  <div class="reveal mt-10 flex flex-col sm:flex-row gap-3">
+   <a href="#sopralluogo" class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 font-semibold hover:opacity-90 transition" style="background:#A64B2A;color:#FFFFFF"><span data-i18n="cta_visit">Richiedi sopralluogo</span><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <a href="tel:+393398084892" class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 font-semibold bg-white text-[#141413] hover:bg-stone-100 transition"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-i18n="cta_call">Chiama subito</span></a>
+   <a href="https://wa.me/393398084892?text=Salve%2C%20vorrei%20richiedere%20un%20preventivo" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 font-semibold text-white border border-white/40 hover:bg-white/10 transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg><span data-i18n="wa">WhatsApp</span></a>
   </div>
  </div>
 </section>
-<section class="py-16 sm:py-20">
- <div class="max-w-6xl mx-auto px-4">
-  <h2 class="font-head font-extrabold text-2xl sm:text-3xl">I nostri servizi</h2>
-  <p class="text-stone-600 mt-2 max-w-2xl">Soluzioni per privati e attività a Carovigno e in tutto l'Alto Salento.</p>
-  <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"><div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 hover:shadow-md transition"><div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg></div><h3 class="font-head font-bold text-lg mb-2">Pavimenti in resina</h3><p class="text-stone-600 text-sm leading-relaxed">Superfici continue, resistenti e facili da pulire per interni ed esterni.</p></div><div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 hover:shadow-md transition"><div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v5H4zM16 6h3v5h-8v4M11 15v6"/></svg></div><h3 class="font-head font-bold text-lg mb-2">Microcemento</h3><p class="text-stone-600 text-sm leading-relaxed">Rivestimenti eleganti per pavimenti, pareti, bagni e cucine.</p></div><div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 hover:shadow-md transition"><div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 11-12 0c0-4.5 6-11 6-11z"/></svg></div><h3 class="font-head font-bold text-lg mb-2">Bagni e docce in resina</h3><p class="text-stone-600 text-sm leading-relaxed">Rivestimenti continui senza fughe, ideali per ambienti umidi.</p></div><div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 hover:shadow-md transition"><div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l9-9 9 9M5 10v10h5v-6h4v6h5V10"/></svg></div><h3 class="font-head font-bold text-lg mb-2">Ristrutturazioni</h3><p class="text-stone-600 text-sm leading-relaxed">Rinnovo completo di ambienti con soluzioni di design.</p></div><div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 hover:shadow-md transition"><div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM3 12h18M12 3v18"/></svg></div><h3 class="font-head font-bold text-lg mb-2">Rivestimenti decorativi</h3><p class="text-stone-600 text-sm leading-relaxed">Finiture d&#x27;effetto per pareti, scale e piani di lavoro.</p></div><div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 hover:shadow-md transition"><div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg></div><h3 class="font-head font-bold text-lg mb-2">Posa su pavimenti esistenti</h3><p class="text-stone-600 text-sm leading-relaxed">Rinnova senza demolire, dove le condizioni lo consentono.</p></div></div>
+<section class="bg-[#141413] text-white">
+ <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-6">
+  <div class="reveal"><p class="font-display text-5xl sm:text-6xl" style="color:#A64B2A"><span class="counter" data-to="5.0" data-dec="1">5.0</span><span class="text-3xl align-top ml-1">★</span></p><p class="mt-2 text-sm text-white/60" data-i18n="stat_rating">Valutazione media su Google</p></div>
+  <div class="reveal"><p class="font-display text-5xl sm:text-6xl" style="color:#A64B2A"><span class="counter" data-to="9" data-dec="0">9</span></p><p class="mt-2 text-sm text-white/60" data-i18n="stat_reviews">Recensioni su Google</p></div>
+  <div class="reveal"><p class="text-sm text-white/60" data-i18n="stat_area">Operiamo in</p><p class="font-display text-2xl sm:text-3xl mt-2" data-i18n="stat_area_v">Provincia di Brindisi</p></div>
+  <div class="reveal"><p class="text-sm text-white/60" data-i18n="stat_visit">Sopralluogo</p><p class="font-display text-2xl sm:text-3xl mt-2" data-i18n="stat_visit_v">Gratuito</p></div>
  </div>
 </section>
-<section class="py-16 sm:py-20 bg-white border-y border-stone-200">
- <div class="max-w-6xl mx-auto px-4">
-  <h2 class="font-head font-extrabold text-2xl sm:text-3xl">Perché sceglierci</h2>
-  <div class="mt-10 grid gap-8 md:grid-cols-3"><div class="flex gap-4"><div class="shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg></div><div><h3 class="font-head font-bold text-lg">Sopralluogo gratuito</h3><p class="text-stone-600 text-sm mt-1 leading-relaxed">Veniamo da te in tutta la provincia di Brindisi per valutare il lavoro, senza impegno.</p></div></div><div class="flex gap-4"><div class="shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg></div><div><h3 class="font-head font-bold text-lg">Materiali certificati</h3><p class="text-stone-600 text-sm mt-1 leading-relaxed">Utilizziamo materiali certificati, scelti per durare nel tempo.</p></div></div><div class="flex gap-4"><div class="shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-white" style="background:#0F4C5C"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div><h3 class="font-head font-bold text-lg">Rispetto dei tempi</h3><p class="text-stone-600 text-sm mt-1 leading-relaxed">Concordiamo le scadenze insieme e lavoriamo per rispettarle.</p></div></div></div>
+<section id="servizi" class="py-24 sm:py-32 scroll-mt-16">
+ <div class="max-w-7xl mx-auto px-5 lg:px-8">
+  <div class="reveal grid lg:grid-cols-2 gap-6 items-end mb-14">
+   <div><p class="text-xs uppercase tracking-[0.3em]" style="color:#A64B2A" data-i18n="services_eyebrow">Servizi</p><h2 class="font-display text-4xl sm:text-5xl mt-4" data-i18n="services_title">Cosa realizziamo</h2></div>
+   <p class="text-stone-600 text-lg lg:text-right" data-i18n="services_sub">Un unico referente, dalla prima visita in cantiere alla consegna.</p></div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10"><article class="reveal group relative border-t border-stone-300 pt-8 pb-10 pr-4">
+      <div class="flex items-start justify-between"><span class="font-display text-5xl text-stone-300 group-hover:text-[#A64B2A] transition-colors">01</span>
+      <span class="w-12 h-12 rounded-full border border-stone-300 flex items-center justify-center group-hover:border-transparent transition" style="color:#A64B2A"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg></span></div>
+      <h3 class="font-display text-2xl mt-6" data-i18n="s0t">Pavimenti in resina</h3>
+      <p class="mt-3 text-stone-600 leading-relaxed" data-i18n="s0d">Superfici continue, resistenti e facili da pulire, per interni ed esterni.</p></article><article class="reveal group relative border-t border-stone-300 pt-8 pb-10 pr-4">
+      <div class="flex items-start justify-between"><span class="font-display text-5xl text-stone-300 group-hover:text-[#A64B2A] transition-colors">02</span>
+      <span class="w-12 h-12 rounded-full border border-stone-300 flex items-center justify-center group-hover:border-transparent transition" style="color:#A64B2A"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v5H4zM16 6.5h3v5h-8v3.5M11 15v6"/></svg></span></div>
+      <h3 class="font-display text-2xl mt-6" data-i18n="s1t">Microcemento</h3>
+      <p class="mt-3 text-stone-600 leading-relaxed" data-i18n="s1d">Rivestimenti materici per pavimenti, pareti, scale e piani.</p></article><article class="reveal group relative border-t border-stone-300 pt-8 pb-10 pr-4">
+      <div class="flex items-start justify-between"><span class="font-display text-5xl text-stone-300 group-hover:text-[#A64B2A] transition-colors">03</span>
+      <span class="w-12 h-12 rounded-full border border-stone-300 flex items-center justify-center group-hover:border-transparent transition" style="color:#A64B2A"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 1 1-12 0c0-4.5 6-11 6-11z"/></svg></span></div>
+      <h3 class="font-display text-2xl mt-6" data-i18n="s2t">Bagni e docce senza fughe</h3>
+      <p class="mt-3 text-stone-600 leading-relaxed" data-i18n="s2d">Rivestimenti continui ideali per ambienti umidi.</p></article><article class="reveal group relative border-t border-stone-300 pt-8 pb-10 pr-4">
+      <div class="flex items-start justify-between"><span class="font-display text-5xl text-stone-300 group-hover:text-[#A64B2A] transition-colors">04</span>
+      <span class="w-12 h-12 rounded-full border border-stone-300 flex items-center justify-center group-hover:border-transparent transition" style="color:#A64B2A"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg></span></div>
+      <h3 class="font-display text-2xl mt-6" data-i18n="s3t">Posa su pavimenti esistenti</h3>
+      <p class="mt-3 text-stone-600 leading-relaxed" data-i18n="s3d">Rinnova senza demolire, dove il fondo lo consente.</p></article><article class="reveal group relative border-t border-stone-300 pt-8 pb-10 pr-4">
+      <div class="flex items-start justify-between"><span class="font-display text-5xl text-stone-300 group-hover:text-[#A64B2A] transition-colors">05</span>
+      <span class="w-12 h-12 rounded-full border border-stone-300 flex items-center justify-center group-hover:border-transparent transition" style="color:#A64B2A"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM3 12h18M12 3v18"/></svg></span></div>
+      <h3 class="font-display text-2xl mt-6" data-i18n="s4t">Rivestimenti decorativi</h3>
+      <p class="mt-3 text-stone-600 leading-relaxed" data-i18n="s4d">Effetti su misura per pareti e superfici d&#x27;arredo.</p></article><article class="reveal group relative border-t border-stone-300 pt-8 pb-10 pr-4">
+      <div class="flex items-start justify-between"><span class="font-display text-5xl text-stone-300 group-hover:text-[#A64B2A] transition-colors">06</span>
+      <span class="w-12 h-12 rounded-full border border-stone-300 flex items-center justify-center group-hover:border-transparent transition" style="color:#A64B2A"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10M10 20v-5h4v5"/></svg></span></div>
+      <h3 class="font-display text-2xl mt-6" data-i18n="s5t">Ristrutturazioni</h3>
+      <p class="mt-3 text-stone-600 leading-relaxed" data-i18n="s5d">Rinnovo completo degli ambienti con soluzioni di design.</p></article></div>
  </div>
 </section>
-<section id="contatti" class="py-16 sm:py-20">
- <div class="max-w-6xl mx-auto px-4 grid gap-10 lg:grid-cols-2">
-  <div>
-   <h2 class="font-head font-extrabold text-2xl sm:text-3xl">Contattaci</h2>
-   <p class="text-stone-600 mt-2">Richiedi un preventivo: ti rispondiamo il prima possibile.</p>
-   <ul class="mt-8 space-y-4">
-    <li class="flex items-center gap-3"><span class="w-10 h-10 rounded-full flex items-center justify-center text-white" style="background:#0F4C5C"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><a href="tel:+393398084892" class="font-semibold text-lg hover:underline">339 808 4892</a></li>
-    <li class="flex items-center gap-3"><span class="w-10 h-10 rounded-full flex items-center justify-center text-white" style="background:#0F4C5C"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4"/></svg></span><span class="font-semibold">Carovigno (BR)</span></li>
-   </ul>
-   <a href="https://www.google.com/maps/place/Ristrutturazioni+e+Resine+Exclusive+Decor+Design+Pavimenti+in+resina,+Microcemento/@40.7034631,17.6600005,17z/data=!3m1!4b1!4m6!3m5!1s0x13465d67be285b6d:0x5bcf1d1040e10e40!8m2!3d40.7034631!4d17.6600005!16s%2Fg%2F11sppbfzpc" target="_blank" rel="noopener" class="mt-8 inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold border-2 bg-white hover:bg-stone-50 transition" style="border-color:#0F4C5C;color:#0F4C5C"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4"/></svg> Apri su Google Maps</a>
+<section id="interventi" class="pb-32 sm:pb-40 scroll-mt-16">
+ <div class="max-w-7xl mx-auto px-5 lg:px-8">
+  <div class="reveal mb-12"><p class="text-xs uppercase tracking-[0.3em]" style="color:#A64B2A" data-i18n="work_eyebrow">I nostri interventi</p>
+   <h2 class="font-display text-4xl sm:text-5xl mt-4" data-i18n="work_title">Spazi che parlano di qualità</h2>
+   <p class="mt-5 inline-flex items-center gap-2 rounded-full border border-stone-300 bg-white px-4 py-2 text-xs text-stone-500"><span class="w-1.5 h-1.5 rounded-full" style="background:#A64B2A"></span><span data-i18n="work_label">Esempio di impaginazione — sostituiremo queste immagini con i tuoi cantieri reali</span></p></div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"><figure class="reveal group relative overflow-hidden rounded-[28px] bg-[#2A2723] aspect-[3/4] ">
+      <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=900&q=80&auto=format&fit=crop" alt="Superficie continua" data-i18n-alt="w0t" width="900" height="1200" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition duration-[1200ms] group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#141413]/90 via-[#141413]/25 to-transparent"></div>
+      <figcaption class="absolute bottom-0 inset-x-0 p-6 text-white"><p class="text-xs uppercase tracking-[0.2em]" style="color:#A64B2A" data-i18n="w0c">Pavimenti in resina</p>
+      <p class="font-display text-2xl mt-2" data-i18n="w0t">Superficie continua</p></figcaption></figure><figure class="reveal group relative overflow-hidden rounded-[28px] bg-[#2A2723] aspect-[3/4] lg:mt-12">
+      <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=900&q=80&auto=format&fit=crop" alt="Bagno in microcemento" data-i18n-alt="w1t" width="900" height="1200" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition duration-[1200ms] group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#141413]/90 via-[#141413]/25 to-transparent"></div>
+      <figcaption class="absolute bottom-0 inset-x-0 p-6 text-white"><p class="text-xs uppercase tracking-[0.2em]" style="color:#A64B2A" data-i18n="w1c">Bagni senza fughe</p>
+      <p class="font-display text-2xl mt-2" data-i18n="w1t">Bagno in microcemento</p></figcaption></figure><figure class="reveal group relative overflow-hidden rounded-[28px] bg-[#2A2723] aspect-[3/4] ">
+      <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=900&q=80&auto=format&fit=crop" alt="Living minimale" data-i18n-alt="w2t" width="900" height="1200" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition duration-[1200ms] group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#141413]/90 via-[#141413]/25 to-transparent"></div>
+      <figcaption class="absolute bottom-0 inset-x-0 p-6 text-white"><p class="text-xs uppercase tracking-[0.2em]" style="color:#A64B2A" data-i18n="w2c">Interni di design</p>
+      <p class="font-display text-2xl mt-2" data-i18n="w2t">Living minimale</p></figcaption></figure><figure class="reveal group relative overflow-hidden rounded-[28px] bg-[#2A2723] aspect-[3/4] lg:mt-12">
+      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80&auto=format&fit=crop" alt="Ambienti essenziali" data-i18n-alt="w3t" width="900" height="1200" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition duration-[1200ms] group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#141413]/90 via-[#141413]/25 to-transparent"></div>
+      <figcaption class="absolute bottom-0 inset-x-0 p-6 text-white"><p class="text-xs uppercase tracking-[0.2em]" style="color:#A64B2A" data-i18n="w3c">Rivestimenti decorativi</p>
+      <p class="font-display text-2xl mt-2" data-i18n="w3t">Ambienti essenziali</p></figcaption></figure></div>
+ </div>
+</section>
+<section class="bg-[#141413] text-white py-24 sm:py-32">
+ <div class="max-w-7xl mx-auto px-5 lg:px-8">
+  <div class="reveal mb-14"><p class="text-xs uppercase tracking-[0.3em]" style="color:#A64B2A" data-i18n="why_eyebrow">Perché sceglierci</p><h2 class="font-display text-4xl sm:text-5xl mt-4 max-w-2xl" data-i18n="why_title">Tre promesse, nessun compromesso</h2></div>
+  <div class="grid md:grid-cols-3 gap-10"><div class="reveal border-t border-white/15 pt-8"><span class="w-12 h-12 rounded-full flex items-center justify-center" style="background:#A64B2A;color:#FFFFFF"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg></span>
+      <h3 class="font-display text-2xl mt-6" data-i18n="why1_t">Sopralluogo gratuito</h3><p class="mt-3 text-white/65 leading-relaxed" data-i18n="why1_d">Veniamo da te in tutta la provincia di Brindisi per valutare il lavoro, senza impegno.</p></div><div class="reveal border-t border-white/15 pt-8"><span class="w-12 h-12 rounded-full flex items-center justify-center" style="background:#A64B2A;color:#FFFFFF"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg></span>
+      <h3 class="font-display text-2xl mt-6" data-i18n="why2_t">Materiali certificati</h3><p class="mt-3 text-white/65 leading-relaxed" data-i18n="why2_d">Selezioniamo materiali certificati, scelti per durare nel tempo e nel clima del Salento.</p></div><div class="reveal border-t border-white/15 pt-8"><span class="w-12 h-12 rounded-full flex items-center justify-center" style="background:#A64B2A;color:#FFFFFF"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg></span>
+      <h3 class="font-display text-2xl mt-6" data-i18n="why3_t">Rispetto dei tempi</h3><p class="mt-3 text-white/65 leading-relaxed" data-i18n="why3_d">Definiamo insieme le scadenze e organizziamo il cantiere per rispettarle.</p></div></div>
+ </div>
+</section>
+<section id="sopralluogo" class="py-24 sm:py-32 scroll-mt-16">
+ <div class="max-w-3xl mx-auto px-5 lg:px-8">
+  <div class="reveal text-center"><p class="text-xs uppercase tracking-[0.3em]" style="color:#A64B2A" data-i18n="cfg_eyebrow">Configuratore</p>
+   <h2 class="font-display text-4xl sm:text-5xl mt-4" data-i18n="cfg_title">Richiedi Sopralluogo in 30 secondi</h2><p class="text-stone-600 mt-4" data-i18n="cfg_sub">Tre passaggi, nessun modulo da compilare.</p></div>
+  <div id="cfg" class="reveal mt-12 bg-white rounded-[28px] border border-stone-200 shadow-[0_30px_80px_-40px_rgba(20,20,19,.35)] p-6 sm:p-10">
+   <div class="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-stone-500"><span id="cfgStepLbl" aria-live="polite"></span><span id="cfgPct"></span></div>
+   <div class="mt-3 h-1 rounded-full bg-stone-200 overflow-hidden"><div id="cfgBar" class="h-full rounded-full transition-all duration-500" style="background:#A64B2A;width:33%"></div></div>
+   <div id="cfgBody" class="mt-8 min-h-[220px]"></div>
+   <div class="mt-8 flex items-center justify-between gap-3">
+    <button type="button" id="cfgBack" class="inline-flex items-center gap-2 text-sm font-semibold text-stone-600 hover:text-stone-900 disabled:opacity-0" disabled><span aria-hidden="true">←</span><span data-i18n="cfg_back">Indietro</span></button>
+    <button type="button" id="cfgNext" class="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold disabled:opacity-40 disabled:cursor-not-allowed" style="background:#A64B2A;color:#FFFFFF" disabled><span data-i18n="cfg_next">Avanti</span><span aria-hidden="true">→</span></button>
+   </div>
   </div>
-  <form id="qf" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-stone-200 space-y-4">
-   <div><label class="block text-sm font-semibold mb-1" for="n">Nome</label><input id="n" required class="w-full rounded-xl border border-stone-300 px-4 py-3 bg-[#FAF8F5]"></div>
-   <div><label class="block text-sm font-semibold mb-1" for="t">Telefono</label><input id="t" type="tel" required class="w-full rounded-xl border border-stone-300 px-4 py-3 bg-[#FAF8F5]"></div>
-   <div><label class="block text-sm font-semibold mb-1" for="m">Messaggio</label><textarea id="m" rows="4" required class="w-full rounded-xl border border-stone-300 px-4 py-3 bg-[#FAF8F5]"></textarea></div>
-   <button type="submit" class="w-full rounded-full py-3.5 font-semibold text-white hover:opacity-90 transition" style="background:#0F4C5C">Richiedi preventivo</button>
-   <p id="ok" class="hidden text-sm text-stone-600">Grazie! Si sta aprendo la conversazione con il messaggio già compilato.</p>
-  </form>
+ </div>
+</section>
+<section id="contatti" class="pb-24 sm:pb-32 scroll-mt-16">
+ <div class="max-w-7xl mx-auto px-5 lg:px-8">
+  <div class="reveal rounded-[32px] bg-[#EFEBE4] p-8 sm:p-14 grid lg:grid-cols-2 gap-10 items-center">
+   <div><p class="text-xs uppercase tracking-[0.3em]" style="color:#A64B2A" data-i18n="contact_eyebrow">Contatti</p><h2 class="font-display text-4xl sm:text-5xl mt-4" data-i18n="contact_title">Parliamo del tuo progetto</h2>
+    <a href="https://www.google.com/maps/place/Ristrutturazioni+e+Resine+Exclusive+Decor+Design+Pavimenti+in+resina,+Microcemento/@40.7034631,17.6600005,17z/data=!3m1!4b1!4m6!3m5!1s0x13465d67be285b6d:0x5bcf1d1040e10e40!8m2!3d40.7034631!4d17.6600005!16s%2Fg%2F11sppbfzpc" target="_blank" rel="noopener" class="mt-8 inline-flex items-center gap-2 rounded-full px-6 py-3.5 font-semibold bg-[#141413] text-white hover:opacity-90 transition"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></svg><span data-i18n="maps">Apri su Google Maps</span></a></div>
+   <dl class="space-y-6">
+    <div class="flex items-center gap-4 border-b border-stone-300 pb-6"><span class="w-12 h-12 rounded-full flex items-center justify-center" style="background:#A64B2A;color:#FFFFFF"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><dt class="text-xs uppercase tracking-[0.2em] text-stone-500" data-i18n="contact_phone">Telefono</dt><dd><a href="tel:+393398084892" class="font-display text-2xl sm:text-3xl hover:underline">339 808 4892</a></dd></div></div>
+    <div class="flex items-center gap-4"><span class="w-12 h-12 rounded-full flex items-center justify-center" style="background:#A64B2A;color:#FFFFFF"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></svg></span><div><dt class="text-xs uppercase tracking-[0.2em] text-stone-500" data-i18n="contact_place">Zona</dt><dd class="font-display text-2xl sm:text-3xl">Carovigno (BR)</dd></div></div>
+   </dl>
+  </div>
  </div>
 </section>
 </main>
-<footer class="bg-stone-900 text-stone-300 py-8">
- <div class="max-w-6xl mx-auto px-4 text-sm text-center">Anteprima dimostrativa realizzata su misura per Ristrutturazioni e Resine Exclusive Decor Design Pavimenti in resina, Microcemento</div>
+<footer class="bg-[#141413] text-white/60">
+ <div class="max-w-7xl mx-auto px-5 lg:px-8 py-10 flex flex-col sm:flex-row gap-4 justify-between text-sm">
+  <p class="font-display text-white text-lg">Exclusive Decor Design</p>
+  <p><span data-i18n="footer">Anteprima dimostrativa realizzata su misura per</span> Ristrutturazioni e Resine Exclusive Decor Design Pavimenti in resina, Microcemento</p>
+ </div>
 </footer>
+<div class="md:hidden fixed bottom-0 inset-x-0 z-50 backdrop-blur-md bg-white/85 border-t border-stone-200 px-4 pt-3 pb-[max(.75rem,env(safe-area-inset-bottom))] flex gap-3">
+ <a href="tel:+393398084892" class="flex-1 flex items-center justify-center gap-2 rounded-full py-3 font-semibold bg-[#141413] text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-i18n="call_short">Chiama</span></a>
+ <a href="https://wa.me/393398084892?text=Salve%2C%20vorrei%20richiedere%20un%20preventivo" target="_blank" rel="noopener" class="flex-1 flex items-center justify-center gap-2 rounded-full py-3 font-semibold bg-[#25D366] text-[#141413]"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg><span data-i18n="wa">WhatsApp</span></a>
+</div>
 <script>
-document.getElementById('qf').addEventListener('submit',function(ev){
- ev.preventDefault();
- var n=document.getElementById('n').value,t=document.getElementById('t').value,m=document.getElementById('m').value;
- var txt='Salve, sono '+n+' (tel. '+t+'). '+m;
- document.getElementById('ok').classList.remove('hidden');
- var d="3398084892";
- var url="https://wa.me/393398084892?text=";
- window.open(url+encodeURIComponent(txt),'_blank');
+(function(){
+var I18N={"it": {"nav_services": "Servizi", "nav_work": "Interventi", "nav_visit": "Sopralluogo", "nav_contact": "Contatti", "call_now": "Chiama ora", "cta_visit": "Richiedi sopralluogo", "cta_call": "Chiama subito", "wa": "WhatsApp", "call_short": "Chiama", "stat_rating": "Valutazione media su Google", "stat_reviews": "Recensioni su Google", "stat_area": "Operiamo in", "stat_area_v": "Provincia di Brindisi", "stat_visit": "Sopralluogo", "stat_visit_v": "Gratuito", "services_eyebrow": "Servizi", "services_title": "Cosa realizziamo", "services_sub": "Un unico referente, dalla prima visita in cantiere alla consegna.", "work_eyebrow": "I nostri interventi", "work_title": "Spazi che parlano di qualità", "work_label": "Esempio di impaginazione — sostituiremo queste immagini con i tuoi cantieri reali", "why_eyebrow": "Perché sceglierci", "why_title": "Tre promesse, nessun compromesso", "why1_t": "Sopralluogo gratuito", "why1_d": "Veniamo da te in tutta la provincia di Brindisi per valutare il lavoro, senza impegno.", "why2_t": "Materiali certificati", "why2_d": "Selezioniamo materiali certificati, scelti per durare nel tempo e nel clima del Salento.", "why3_t": "Rispetto dei tempi", "why3_d": "Definiamo insieme le scadenze e organizziamo il cantiere per rispettarle.", "cfg_eyebrow": "Configuratore", "cfg_title": "Richiedi Sopralluogo in 30 secondi", "cfg_sub": "Tre passaggi, nessun modulo da compilare.", "cfg_step": "Passo", "cfg_of": "di", "cfg_q1": "Che tipo di intervento ti serve?", "cfg_q2": "In quale comune si trova l'immobile?", "cfg_q3": "Riepilogo della richiesta", "cfg_back": "Indietro", "cfg_next": "Avanti", "cfg_send": "Invia richiesta su WhatsApp", "cfg_type": "Intervento", "cfg_place": "Comune", "cfg_note": "Si aprirà WhatsApp con il messaggio già compilato: ti basta premere invio.", "cfg_landline": "Chiamaci per fissare il sopralluogo: ti rispondiamo noi.", "cfg_restart": "Ricomincia", "msg_hello": "Salve, vorrei richiedere un sopralluogo.", "msg_type": "Intervento", "msg_place": "Comune", "msg_end": "Grazie!", "contact_eyebrow": "Contatti", "contact_title": "Parliamo del tuo progetto", "contact_phone": "Telefono", "contact_place": "Zona", "maps": "Apri su Google Maps", "footer": "Anteprima dimostrativa realizzata su misura per", "reviews_word": "recensioni", "on_google": "su Google", "other_place": "Altro comune", "kind": "Resine e microcemento", "h1": "Resine e microcemento: superfici continue che trasformano lo spazio", "sub": "Pavimenti, pareti e bagni senza fughe per case, ville e locali in tutto l'Alto Salento.", "hero_alt": "Immagine d'atmosfera di architettura mediterranea", "s0t": "Pavimenti in resina", "s0d": "Superfici continue, resistenti e facili da pulire, per interni ed esterni.", "s1t": "Microcemento", "s1d": "Rivestimenti materici per pavimenti, pareti, scale e piani.", "s2t": "Bagni e docce senza fughe", "s2d": "Rivestimenti continui ideali per ambienti umidi.", "s3t": "Posa su pavimenti esistenti", "s3d": "Rinnova senza demolire, dove il fondo lo consente.", "s4t": "Rivestimenti decorativi", "s4d": "Effetti su misura per pareti e superfici d'arredo.", "s5t": "Ristrutturazioni", "s5d": "Rinnovo completo degli ambienti con soluzioni di design.", "w0t": "Superficie continua", "w0c": "Pavimenti in resina", "w1t": "Bagno in microcemento", "w1c": "Bagni senza fughe", "w2t": "Living minimale", "w2c": "Interni di design", "w3t": "Ambienti essenziali", "w3c": "Rivestimenti decorativi"}, "en": {"nav_services": "Services", "nav_work": "Projects", "nav_visit": "Site visit", "nav_contact": "Contact", "call_now": "Call now", "cta_visit": "Book a site visit", "cta_call": "Call now", "wa": "WhatsApp", "call_short": "Call", "stat_rating": "Average rating on Google", "stat_reviews": "Google reviews", "stat_area": "We work across", "stat_area_v": "Province of Brindisi", "stat_visit": "Site visit", "stat_visit_v": "Free of charge", "services_eyebrow": "Services", "services_title": "What we build", "services_sub": "One point of contact, from the first site visit to handover.", "work_eyebrow": "Our projects", "work_title": "Spaces that speak of quality", "work_label": "Layout example — we will replace these images with photos of your real projects", "why_eyebrow": "Why choose us", "why_title": "Three promises, no compromises", "why1_t": "Free site visit", "why1_d": "We come to you anywhere in the province of Brindisi to assess the work, with no obligation.", "why2_t": "Certified materials", "why2_d": "We select certified materials, chosen to last and to withstand the Salento climate.", "why3_t": "On-time delivery", "why3_d": "We agree on deadlines together and plan the work to meet them.", "cfg_eyebrow": "Configurator", "cfg_title": "Book a site visit in 30 seconds", "cfg_sub": "Three quick steps, no forms to fill in.", "cfg_step": "Step", "cfg_of": "of", "cfg_q1": "What kind of work do you need?", "cfg_q2": "Where is the property?", "cfg_q3": "Your request", "cfg_back": "Back", "cfg_next": "Next", "cfg_send": "Send request on WhatsApp", "cfg_type": "Work", "cfg_place": "Location", "cfg_note": "WhatsApp will open with your message ready: just press send.", "cfg_landline": "Give us a call to arrange the site visit.", "cfg_restart": "Start over", "msg_hello": "Hello, I would like to book a site visit.", "msg_type": "Work", "msg_place": "Location", "msg_end": "Thank you!", "contact_eyebrow": "Contact", "contact_title": "Let's talk about your project", "contact_phone": "Phone", "contact_place": "Area", "maps": "Open in Google Maps", "footer": "Demo preview custom-made for", "reviews_word": "reviews", "on_google": "on Google", "other_place": "Other town", "kind": "Resin & microcement", "h1": "Seamless Resin & Microcement Floors in Carovigno & Ostuni", "sub": "Joint-free floors, walls and bathrooms for homes, villas and venues across Alto Salento.", "hero_alt": "Mood image of Mediterranean architecture", "s0t": "Resin flooring", "s0d": "Seamless, durable, easy-clean surfaces for indoors and outdoors.", "s1t": "Microcement", "s1d": "Textured finishes for floors, walls, stairs and worktops.", "s2t": "Joint-free bathrooms", "s2d": "Seamless coatings ideal for wet areas.", "s3t": "Over existing floors", "s3d": "Renew without demolition, where the substrate allows.", "s4t": "Decorative finishes", "s4d": "Custom effects for walls and furniture surfaces.", "s5t": "Renovations", "s5d": "Complete interior makeovers with a design approach.", "w0t": "Seamless surface", "w0c": "Resin floors", "w1t": "Microcement bathroom", "w1c": "Joint-free bathrooms", "w2t": "Minimal living", "w2c": "Design interiors", "w3t": "Essential spaces", "w3c": "Decorative finishes"}};
+var CFG={"types": [["Pavimento in resina", "Resin flooring"], ["Microcemento", "Microcement"], ["Bagno in resina o microcemento", "Resin or microcement bathroom"], ["Ristrutturazione completa", "Full renovation"], ["Decorazioni e finiture", "Decorative finishes"], ["Altro intervento", "Other work"]], "comuni": ["Carovigno", "Ostuni", "San Vito dei Normanni", "Ceglie Messapica"], "mobile": true, "digits": "3398084892", "tel": "tel:+393398084892"};
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var lang='it';try{var sv=localStorage.getItem('anteprime-lang');if(sv==='en'||sv==='it')lang=sv;}catch(e){}
+function tr(k){return (I18N[lang]&&I18N[lang][k])||I18N.it[k]||'';}
+function applyLang(l){
+ lang=l;document.documentElement.lang=l;
+ try{localStorage.setItem('anteprime-lang',l);}catch(e){}
+ document.querySelectorAll('[data-i18n]').forEach(function(el){var v=tr(el.getAttribute('data-i18n'));if(v)el.textContent=v;});
+ document.querySelectorAll('[data-i18n-alt]').forEach(function(el){var v=tr(el.getAttribute('data-i18n-alt'));if(v)el.alt=v;});
+ document.querySelectorAll('.lang-btn').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
+ render();
+}
+document.querySelectorAll('.lang-btn').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang);});});
+// navbar compact
+var nav=document.getElementById('nav');
+function onScroll(){nav.classList.toggle('compact',window.scrollY>40);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+// counters
+function runCounter(el){
+ var to=parseFloat(el.dataset.to),dec=parseInt(el.dataset.dec,10)||0;
+ if(reduce){el.textContent=to.toFixed(dec);return;}
+ var t0=null,dur=1600;
+ function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1),v=to*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec);if(p<1)requestAnimationFrame(step);}
+ el.textContent=(0).toFixed(dec);requestAnimationFrame(step);
+}
+// reveal
+var revs=document.querySelectorAll('.reveal'),cnts=document.querySelectorAll('.counter');
+if(reduce||!('IntersectionObserver' in window)){revs.forEach(function(r){r.classList.add('in');});cnts.forEach(function(c){c.textContent=parseFloat(c.dataset.to).toFixed(parseInt(c.dataset.dec,10)||0);});}
+else{
+ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+ revs.forEach(function(r){io.observe(r);});
+ var ic=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){runCounter(en.target);ic.unobserve(en.target);}});},{threshold:.6});
+ cnts.forEach(function(c){ic.observe(c);});
+}
+// configurator
+var st={step:1,type:null,place:null};
+var body=document.getElementById('cfgBody'),back=document.getElementById('cfgBack'),next=document.getElementById('cfgNext');
+var L=lang==='en'?1:0;
+function li(){return lang==='en'?1:0;}
+function placeName(i){return i===CFG.comuni.length?tr('other_place'):CFG.comuni[i];}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function message(){return tr('msg_hello')+'\n'+tr('msg_type')+': '+CFG.types[st.type][li()]+'\n'+tr('msg_place')+': '+placeName(st.place)+'\n'+tr('msg_end');}
+function waLink(){return 'https://wa.me/39'+CFG.digits+'?text='+encodeURIComponent(message());}
+function opts(list,sel,key){return '<div class="grid sm:grid-cols-2 gap-3">'+list.map(function(lbl,i){return '<button type="button" class="opt text-left rounded-2xl border border-stone-300 px-5 py-4 font-medium hover:border-stone-900" data-'+key+'="'+i+'" aria-pressed="'+(sel===i)+'">'+esc(lbl)+'</button>';}).join('')+'</div>';}
+function render(){
+ if(!body)return;
+ document.getElementById('cfgStepLbl').textContent=tr('cfg_step')+' '+st.step+' '+tr('cfg_of')+' 3';
+ document.getElementById('cfgPct').textContent=Math.round(st.step/3*100)+'%';
+ document.getElementById('cfgBar').style.width=(st.step/3*100)+'%';
+ back.disabled=st.step===1;
+ if(st.step===1){body.innerHTML='<h3 class="font-display text-2xl sm:text-3xl mb-6">'+esc(tr('cfg_q1'))+'</h3>'+opts(CFG.types.map(function(x){return x[li()];}),st.type,'t');next.disabled=st.type===null;next.classList.remove('hidden');}
+ else if(st.step===2){var pl=CFG.comuni.slice();pl.push(tr('other_place'));body.innerHTML='<h3 class="font-display text-2xl sm:text-3xl mb-6">'+esc(tr('cfg_q2'))+'</h3>'+opts(pl,st.place,'p');next.disabled=st.place===null;next.classList.remove('hidden');}
+ else{
+  next.classList.add('hidden');
+  var sum='<h3 class="font-display text-2xl sm:text-3xl mb-6">'+esc(tr('cfg_q3'))+'</h3><dl class="rounded-2xl bg-[#F9F7F4] divide-y divide-stone-200 mb-6"><div class="flex justify-between gap-4 p-4"><dt class="text-stone-500">'+esc(tr('cfg_type'))+'</dt><dd class="font-semibold text-right">'+esc(CFG.types[st.type][li()])+'</dd></div><div class="flex justify-between gap-4 p-4"><dt class="text-stone-500">'+esc(tr('cfg_place'))+'</dt><dd class="font-semibold text-right">'+esc(placeName(st.place))+'</dd></div></dl>';
+  if(CFG.mobile){sum+='<a id="cfgSend" href="'+esc(waLink())+'" target="_blank" rel="noopener" class="flex w-full items-center justify-center gap-2 rounded-full py-4 font-semibold bg-[#25D366] text-[#141413] hover:opacity-90">'+"<svg class=\"w-5 h-5\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z\"/></svg>"+'<span>'+esc(tr('cfg_send'))+'</span></a><p class="text-sm text-stone-500 mt-3 text-center">'+esc(tr('cfg_note'))+'</p>';}
+  else{sum+='<p class="text-stone-600 mb-4">'+esc(tr('cfg_landline'))+'</p><a id="cfgSend" href="'+CFG.tel+'" class="flex w-full items-center justify-center gap-2 rounded-full py-4 font-semibold bg-[#141413] text-white">'+esc(tr('call_now'))+'</a>';}
+  sum+='<button type="button" id="cfgRestart" class="mt-4 w-full text-sm text-stone-500 hover:text-stone-900 underline underline-offset-4">'+esc(tr('cfg_restart'))+'</button>';
+  body.innerHTML=sum;
+  document.getElementById('cfgRestart').addEventListener('click',function(){st={step:1,type:null,place:null};render();});
+ }
+}
+body.addEventListener('click',function(ev){
+ var b=ev.target.closest('.opt');if(!b)return;
+ if(b.dataset.t!==undefined){st.type=+b.dataset.t;} if(b.dataset.p!==undefined){st.place=+b.dataset.p;}
+ render();
 });
+next.addEventListener('click',function(){if(st.step===1&&st.type!==null)st.step=2;else if(st.step===2&&st.place!==null)st.step=3;render();});
+back.addEventListener('click',function(){if(st.step>1)st.step--;render();});
+applyLang(lang);
+})();
 </script>
 </body>
 </html>
